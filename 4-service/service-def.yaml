@@ -5,7 +5,7 @@ metadata:
 spec:
   type: NodePort
   selector:
-    app: myapp
+    app: myapp # take from deployment's pod - app: myapp
   ports:
     - protocol: TCP
       port: 80
